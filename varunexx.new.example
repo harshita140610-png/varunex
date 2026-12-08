@@ -1,0 +1,38 @@
+# ==========================================
+# VARUNEX — PROJECT MONSOON SHIELD
+# Environment Configuration
+# ==========================================
+
+# Server Configuration
+PORT=4000
+NODE_ENV=development
+CLIENT_URL=http://localhost:5173
+
+# Security & Authentication
+# Generate a strong 64-char random hex secret for production
+JWT_SECRET=change-this-to-a-long-random-secret-in-production
+SESSION_COOKIE_NAME=varunex_session
+
+# Relational Database (SQLite file path; PostgreSQL URL optional for external deployments)
+DATABASE_PATH=./server/data/varunex.db
+
+# File Upload Storage
+UPLOAD_DIR=./server/uploads
+MAX_UPLOAD_MB=5
+
+# Initial Administrator Provisioning (Used ONLY by npm run provision-admin)
+# NEVER hardcode real credentials in source code or commit .env
+VARUNEX_ADMIN_NAME=Municipal Disaster Administrator
+VARUNEX_ADMIN_EMAIL=admin@jabalpur-varunex.local
+VARUNEX_ADMIN_PASSWORD=ChangeMe!StrongPassword2026
+
+# Weather Data Providers
+# Open-Meteo works out-of-the-box without an API key for Jabalpur (23.1667, 79.9333)
+WEATHER_PROVIDER=open-meteo
+JABALPUR_LAT=23.1667
+JABALPUR_LON=79.9333
+# Optional secondary provider key (leave empty if unused)
+OPENWEATHER_API_KEY=
+
+# Frontend Vite Proxy / API Base
+VITE_API_BASE_URL=/api
